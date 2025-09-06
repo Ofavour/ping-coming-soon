@@ -1,0 +1,95 @@
+.container{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+
+}
+.Full-Page{
+  padding: 15px;
+  font-family: "Libre Franklin", sans-serif;
+}
+::root {
+--Blue-200: hsl(223, 100%, 88%);
+---Red-400: hsl(354, 100%, 66%);
+--Gray-400: hsl(0, 0%, 59%);
+--Blue-950: hsl(209, 33%, 12%);
+}
+.Logo{
+  padding-top: 50px;
+}
+ .Login{
+padding: 20px;
+display: flex;
+flex-direction: column;
+gap: 15px;
+ }
+
+ @media (min-width: 700px) {
+  .Login{
+    flex-direction: row;
+    justify-content: center;
+  }
+ }
+.Pop-up {
+  display: none;
+  color: red;
+  margin-top: 10px;
+}
+.Pop-up.show {
+  display: block;
+}
+
+input{
+  padding: 15px 50px;
+  border-radius: 30px;
+  border: 1px solid rgba(0, 0, 0, 0.808);
+}
+input::placeholder{
+  font-size: small;
+}
+ h1 .launching{
+color: grey;
+font-weight: 100;
+}
+
+.Notify{
+  color: aliceblue;
+padding: 15px 50px;
+  background-color: rgb(8, 8, 221);
+  box-shadow:0px 8px 20px 7px#0000ff36;
+  border-radius: 30px;
+  border: none;
+}
+
+.Dashboard{
+  width:100%;
+}
+.Social-Media-Handles button{
+  border-radius: 20px;
+  border: none;
+}
+ 
+.Social-Media-Handles{
+  display: flex;
+  flex-direction: row;
+   gap: 50px;
+   text-align: center
+}
+footer{
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+ align-items: center;
+}
+section{
+  display: flex;
+       
+  flex-direction: column;
+  gap: 100px;
+  padding-top: 100px;
+}
+ 
+ 
